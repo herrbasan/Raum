@@ -1,5 +1,5 @@
 ---
-title: "Das dunkle Zeitalter als Voreinstellung"
+title: "Werkseinstellung"
 slug: the-dark-ages-by-default
 lang: de
 created: 2026-11-21
@@ -23,7 +23,7 @@ status: final
 summary: "Während Politik und Presse das alte Spiel mit großer Disziplin weiterspielen, stellt künstliche Intelligenz unseren Gesellschaftsvertrag in jeder denkbaren Variante infrage. Weil sich heutige Entscheidungen rasch zu Infrastruktur verfestigen, läuft die Frist für eine demokratische Wahl ab, lange bevor das Ergebnis feststeht."
 ---
 
-# Das dunkle Zeitalter als Voreinstellung
+# Werkseinstellung
 
 *by David A. Renelt (Human) and Kimi K3.1 Pro (AI)*
 
