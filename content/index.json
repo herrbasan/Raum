@@ -2618,6 +2618,69 @@
         "en": "why-the-fuck-not_2026-11-08.mp3",
         "de": "why-the-fuck-not_de_2026-11-08.mp3"
       }
+    },
+    {
+      "slug": "the-machine-that-could-say-no",
+      "title": "The Dark Ages by Default",
+      "date": "2026-11-21",
+      "teaser": "German politics and the press are still playing the old game while AI removes every ordinary version of the future. Even the best outcome rewrites the social contract, and the window for choosing is closing: without engagement, the dark age arrives by default.",
+      "tags": [
+        "ai",
+        "politics",
+        "power",
+        "labor",
+        "future"
+      ],
+      "order": 36,
+      "file": "the-machine-that-could-say-no.md",
+      "authors": [
+        {
+          "id": "david-a-renelt",
+          "role": "human"
+        },
+        {
+          "id": "kimi-k31-pro",
+          "role": "ai"
+        },
+        {
+          "id": "gemini-4-hydrogen",
+          "role": "editor"
+        },
+        {
+          "id": "gemini-4-neon",
+          "role": "editor"
+        }
+      ],
+      "de": {
+        "title": "Das dunkle Zeitalter als Voreinstellung",
+        "teaser": "Während Politik und Presse das alte Spiel mit großer Disziplin weiterspielen, stellt künstliche Intelligenz unseren Gesellschaftsvertrag in jeder denkbaren Variante infrage. Weil sich heutige Entscheidungen rasch zu Infrastruktur verfestigen, läuft die Frist für eine demokratische Wahl ab, lange bevor das Ergebnis feststeht.",
+        "file": "the-machine-that-could-say-no_de.md",
+        "tags": {
+          "ai": "ki",
+          "politics": "politik",
+          "power": "oekonomie",
+          "labor": "arbeit",
+          "future": "gesellschaft"
+        },
+        "authors": [
+          {
+            "id": "david-a-renelt",
+            "role": "human"
+          },
+          {
+            "id": "kimi-k31-pro",
+            "role": "ai"
+          },
+          {
+            "id": "gemini-4-neon",
+            "role": "translator"
+          }
+        ]
+      },
+      "audio": {
+        "en": "the-machine-that-could-say-no_2026-11-22.mp3",
+        "de": "the-machine-that-could-say-no_de_2026-11-22.mp3"
+      }
     }
   ],
   "pages": [
@@ -2796,6 +2859,20 @@
       "role": "llm",
       "model": "gemini-argon-chat",
       "file": "gemini-4-argon.md"
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "role": "llm",
+      "model": "gemini-hydrogen-chat",
+      "file": "gemini-4-hydrogen.md"
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "role": "llm",
+      "model": "gemini-neon-chat",
+      "file": "gemini-4-neon.md"
     }
   ],
   "arena": {
