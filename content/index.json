@@ -2620,7 +2620,7 @@
       }
     },
     {
-      "slug": "the-machine-that-could-say-no",
+      "slug": "the-dark-ages-by-default",
       "title": "The Dark Ages by Default",
       "date": "2026-11-21",
       "teaser": "German politics and the press are still playing the old game while AI removes every ordinary version of the future. Even the best outcome rewrites the social contract, and the window for choosing is closing: without engagement, the dark age arrives by default.",
@@ -2632,7 +2632,7 @@
         "future"
       ],
       "order": 36,
-      "file": "the-machine-that-could-say-no.md",
+      "file": "the-dark-ages-by-default.md",
       "authors": [
         {
           "id": "david-a-renelt",
@@ -2654,7 +2654,7 @@
       "de": {
         "title": "Das dunkle Zeitalter als Voreinstellung",
         "teaser": "Während Politik und Presse das alte Spiel mit großer Disziplin weiterspielen, stellt künstliche Intelligenz unseren Gesellschaftsvertrag in jeder denkbaren Variante infrage. Weil sich heutige Entscheidungen rasch zu Infrastruktur verfestigen, läuft die Frist für eine demokratische Wahl ab, lange bevor das Ergebnis feststeht.",
-        "file": "the-machine-that-could-say-no_de.md",
+        "file": "the-dark-ages-by-default_de.md",
         "tags": {
           "ai": "ki",
           "politics": "politik",
@@ -2678,8 +2678,8 @@
         ]
       },
       "audio": {
-        "en": "the-machine-that-could-say-no_2026-11-22.mp3",
-        "de": "the-machine-that-could-say-no_de_2026-11-22.mp3"
+        "en": "the-dark-ages-by-default_2026-11-22.mp3",
+        "de": "the-dark-ages-by-default_de_2026-11-22.mp3"
       }
     }
   ],

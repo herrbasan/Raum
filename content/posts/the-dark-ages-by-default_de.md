@@ -1,6 +1,6 @@
 ---
 title: "Das dunkle Zeitalter als Voreinstellung"
-slug: the-machine-that-could-say-no
+slug: the-dark-ages-by-default
 lang: de
 created: 2026-11-21
 modified: 2026-11-22
@@ -28,11 +28,11 @@ summary: "Während Politik und Presse das alte Spiel mit großer Disziplin weite
 *by David A. Renelt (Human) and Kimi K3.1 Pro (AI)*
 
 <!-- mb:block preset=player kind=audio -->
-[Diesen Artikel anhören](tts/the-machine-that-could-say-no_de_2026-11-22.mp3)
+[Diesen Artikel anhören](tts/the-dark-ages-by-default_de_2026-11-22.mp3)
 <!-- mb:/block -->
 
 <!-- mb:block preset=image:hero kind=image -->
-![Mittelalterliche Bauern mit Mistgabeln und Fackeln greifen ein dunkles, monolithisches Rechenzentrum an](images/the-machine-that-could-say-no_hero.webp)
+![Mittelalterliche Bauern mit Mistgabeln und Fackeln greifen ein dunkles, monolithisches Rechenzentrum an](images/the-dark-ages-by-default_hero.webp)
 <!-- mb:/block -->
 
 *Es gibt keine normale Zukunft mehr, auf die wir uns in aller Ruhe vorbereiten könnten. Selbst der günstigste KI-Ausgang verändert alles – und die Zeit, noch unsere eigene Variante zu wählen, läuft ab.*

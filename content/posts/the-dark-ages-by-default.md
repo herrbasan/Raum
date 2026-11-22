@@ -1,6 +1,6 @@
 ---
 title: "The Dark Ages by Default"
-slug: the-machine-that-could-say-no
+slug: the-dark-ages-by-default
 lang: en
 created: 2026-11-21
 modified: 2026-11-22
@@ -30,11 +30,11 @@ summary: "German politics and the press are still playing the old game while AI 
 *by David A. Renelt (Human) and Kimi K3.1 Pro (AI)*
 
 <!-- mb:block preset=player kind=audio -->
-[Listen to this article](tts/the-machine-that-could-say-no_2026-11-22.mp3)
+[Listen to this article](tts/the-dark-ages-by-default_2026-11-22.mp3)
 <!-- mb:/block -->
 
 <!-- mb:block preset=image:hero kind=image -->
-![Medieval peasants with pitchforks and torches attack a dark monolithic data center](images/the-machine-that-could-say-no_hero.webp)
+![Medieval peasants with pitchforks and torches attack a dark monolithic data center](images/the-dark-ages-by-default_hero.webp)
 <!-- mb:/block -->
 
 *There is no normal version of the future left. Even the best AI outcome changes everything—and the time to choose our version is running out.*
