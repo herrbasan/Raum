@@ -2681,6 +2681,63 @@
         "en": "the-dark-ages-by-default_2026-11-22.mp3",
         "de": "the-dark-ages-by-default_de_2026-11-22.mp3"
       }
+    },
+    {
+      "slug": "the-generation-ship-problem",
+      "title": "The Generation Ship Problem",
+      "date": "2026-12-05",
+      "teaser": "When models and workflows change faster than projects can be finished, launching early is no protection against being overtaken. The work has to be organized for replacement while it is still underway.",
+      "tags": [
+        "ai",
+        "software-development",
+        "workflows",
+        "future"
+      ],
+      "order": 37,
+      "file": "the-generation-ship-problem.md",
+      "authors": [
+        {
+          "id": "david-a-renelt",
+          "role": "human"
+        },
+        {
+          "id": "kimi-k31-pro",
+          "role": "ai"
+        }
+      ],
+      "de": {
+        "title": "Das Generationenschiff-Problem",
+        "teaser": "Wenn sich Modelle und Arbeitsabläufe schneller verändern, als Projekte fertig werden, schützt auch ein früher Start nicht davor, überholt zu werden. Die Arbeit muss so organisiert sein, dass sie sich während der Fahrt umbauen lässt.",
+        "file": "the-generation-ship-problem_de.md",
+        "tags": {
+          "ai": "ki",
+          "software-development": "softwareentwicklung",
+          "workflows": "arbeitsablaeufe",
+          "future": "zukunft"
+        },
+        "authors": [
+          {
+            "id": "david-a-renelt",
+            "role": "human"
+          },
+          {
+            "id": "kimi-k31-pro",
+            "role": "ai"
+          },
+          {
+            "id": "gemini-4-neon",
+            "role": "translator"
+          },
+          {
+            "id": "dana-renelt",
+            "role": "editor"
+          }
+        ]
+      },
+      "audio": {
+        "en": "the-generation-ship-problem_2026-12-05.mp3",
+        "de": "the-generation-ship-problem_de_2026-12-05.mp3"
+      }
     }
   ],
   "pages": [
