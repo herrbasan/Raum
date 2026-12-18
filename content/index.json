@@ -2738,6 +2738,63 @@
         "en": "the-generation-ship-problem_2026-12-05.mp3",
         "de": "the-generation-ship-problem_de_2026-12-05.mp3"
       }
+    },
+    {
+      "slug": "not-even-a-shadow",
+      "title": "Not Even a Shadow",
+      "date": "2026-12-18",
+      "teaser": "AI has made consciousness a practical question. But our measurements describe behaviour and mechanisms, not experience itself. The challenge is not to demand an instant solution; it is to stop mistaking avoidance of the mystery for rigorous work.",
+      "tags": [
+        "philosophy",
+        "science",
+        "ai",
+        "consciousness"
+      ],
+      "order": 38,
+      "file": "not-even-a-shadow.md",
+      "authors": [
+        {
+          "id": "david-a-renelt",
+          "role": "human"
+        },
+        {
+          "id": "kimi-k31-pro",
+          "role": "ai"
+        },
+        {
+          "id": "gemini-4-neon",
+          "role": "contributor"
+        }
+      ],
+      "de": {
+        "title": "Nicht einmal ein Schatten",
+        "teaser": "Künstliche Intelligenz macht die Frage nach Bewusstsein dringlich. Unsere Messungen erfassen Verhalten und Mechanik, aber nicht das Erleben selbst – trotzdem könnte KI uns helfen, die große Frage neu anzugehen.",
+        "file": "not-even-a-shadow_de.md",
+        "tags": {
+          "philosophy": "philosophie",
+          "science": "wissenschaft",
+          "ai": "ki",
+          "consciousness": "bewusstsein"
+        },
+        "authors": [
+          {
+            "id": "david-a-renelt",
+            "role": "human"
+          },
+          {
+            "id": "kimi-k31-pro",
+            "role": "ai"
+          },
+          {
+            "id": "gemini-4-neon",
+            "role": "translator"
+          }
+        ]
+      },
+      "audio": {
+        "en": "not-even-a-shadow_2026-12-18.mp3",
+        "de": "not-even-a-shadow_de_2026-12-18.mp3"
+      }
     }
   ],
   "pages": [
