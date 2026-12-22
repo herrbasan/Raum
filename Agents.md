@@ -492,6 +492,7 @@ Both take `-Slug`, `-Language en|de`, and optional `-Tier turbo|hd|eleven` (defa
 
 | What | Where |
 |------|-------|
+| **Publishing recipe (executable)** | MCP storage: `raum.com/publish.md` — the canonical publish/update procedure, chat-triggerable |
 | Blog posts (18 EN+DE) | MCP storage: `blog/posts/`, drafts in `blog/drafts/`, retired in `blog/attic/` |
 | Author bios (5) | MCP storage: `blog/authors/{id}.md` |
 | Blog working spec (byline, frontmatter, German rules) | MCP storage: `blog/AGENTS.md` |
@@ -541,6 +542,8 @@ The renderer reads from the repo at runtime, so the repo must contain a current 
 5. **Author bios live in storage** at `storage/blog/authors/{id}.md`. The repo copies in `content/authors/` are synced. The bios are the source for `#author=id` pages. **Never inline a bio into About or any other page** — link it.
 
 ### Publish pipeline (new post)
+
+**Executable recipe:** `storage/raum.com/publish.md` is the canonical, chat-triggerable procedure (QA in storage → handoff to a repo agent in `d:\DEV\Raum` → mirror/manifest/build/validate/push). The chat app's standing instructions point there when the user says "publish X". The steps below are the background description; where they differ, the recipe wins.
 
 A post is **publishable** when it sits in `storage/blog/posts/` (elevated from `drafts/`) AND its German version exists. **Publishing itself is user-triggered** — the user says "publish X", never publish on your own initiative.
 
