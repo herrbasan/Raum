@@ -2795,6 +2795,65 @@
         "en": "not-even-a-shadow_2026-12-18.mp3",
         "de": "not-even-a-shadow_de_2026-12-18.mp3"
       }
+    },
+    {
+      "slug": "head-of-taste",
+      "title": "Head of Taste",
+      "date": "2026-12-23",
+      "teaser": "The central AI disruption is not merely job replacement but organizational scale without headcount. Even if new jobs appear, labor can lose the leverage that came from being necessary.",
+      "tags": [
+        "ai",
+        "labor",
+        "automation",
+        "power"
+      ],
+      "order": 39,
+      "file": "head-of-taste.md",
+      "authors": [
+        {
+          "id": "david-a-renelt",
+          "role": "human"
+        },
+        {
+          "id": "kimi-k31-pro",
+          "role": "ai"
+        }
+      ],
+      "de": {
+        "title": "Wie viele Heads of Taste brauchen wir?",
+        "teaser": "KI verändert nicht nur, welche Arbeit Menschen erledigen, sondern wie viele Menschen ein Unternehmen überhaupt benötigt. Auch wenn neue Berufe entstehen, kann Arbeit die Verhandlungsmacht verlieren, die aus ihrer Unverzichtbarkeit entstand.",
+        "file": "head-of-taste_de.md",
+        "tags": {
+          "ai": "ki",
+          "labor": "arbeit",
+          "automation": "automatisierung",
+          "power": "macht"
+        },
+        "authors": [
+          {
+            "id": "david-a-renelt",
+            "role": "human"
+          },
+          {
+            "id": "kimi-k31-pro",
+            "role": "ai"
+          },
+          {
+            "id": "claude-opus-5-6",
+            "role": "translator"
+          }
+        ]
+      },
+      "links": {
+        "related": [
+          "the-rupture",
+          "who-is-ai-coming-for-first"
+        ]
+      },
+      "audio": {
+        "en": "head-of-taste_2026-12-23.mp3",
+        "de": "head-of-taste_de_2026-12-23.mp3"
+      }
     }
   ],
   "pages": [
@@ -2889,6 +2948,13 @@
       "role": "llm",
       "model": "claude-chat",
       "file": "claude.md"
+    },
+    {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "role": "llm",
+      "model": "claude-opus-chat",
+      "file": "claude-opus-5-6.md"
     },
     {
       "id": "gemini-3-7-flash",
